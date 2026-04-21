@@ -17,6 +17,10 @@
 /.next/
 /out/
 
+# local demo runtime
+/data/index/
+/data/runtime/
+
 # production
 /build
 
